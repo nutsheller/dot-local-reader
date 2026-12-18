@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.exe
+*.wav
+*.pt
+*.pcm
+*.safetensors
+*.log
+*.jsonl
+.env*
+host/local-config.json
+host/windows-python.txt
+host/extension-origin.txt
+host/native-host.json
+host/run-*/

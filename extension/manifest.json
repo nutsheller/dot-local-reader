@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Dot 本地朗读",
+  "version": "0.1.0",
+  "description": "只朗读用户选中的 Dot 网页的新回复。",
+  "permissions": [
+    "nativeMessaging",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "optional_host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_title": "Dot 本地朗读：点击启用或停用"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
